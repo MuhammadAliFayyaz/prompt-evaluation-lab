@@ -1,0 +1,17 @@
+mode,prompt,ticket_id,ticket,expected,actual,json_valid,schema_valid,category_correct,status,failure_reason,raw_output
+mock (fixed invented responses; NOT model evaluation),basic,T01,The invoice charged me twice for my plan.,billing,billing,True,True,True,pass,,"{""category"":""billing""}"
+mock (fixed invented responses; NOT model evaluation),basic,T02,The dashboard crashes when I export a report.,technical,,False,False,False,fail,invalid JSON,Technical
+mock (fixed invented responses; NOT model evaluation),basic,T03,I forgot my password and cannot sign in.,account,account,True,True,True,pass,,"{""category"":""account""}"
+mock (fixed invented responses; NOT model evaluation),basic,T04,Can you tell me where to find the product documentation?,other,technical,True,True,False,fail,wrong category,"{""category"":""technical""}"
+mock (fixed invented responses; NOT model evaluation),basic,T05,Please send a receipt for last month's payment.,billing,billing,True,True,True,pass,,"{""category"":""billing""}"
+mock (fixed invented responses; NOT model evaluation),basic,T06,The upload button shows error 500.,technical,,True,False,False,fail,expected exactly one category key,"{""label"":""technical""}"
+mock (fixed invented responses; NOT model evaluation),basic,T07,I need to change the email address on my profile.,account,account,True,True,True,pass,,"{""category"":""account""}"
+mock (fixed invented responses; NOT model evaluation),basic,T08,Do you have plans to add a dark mode?,other,,False,False,False,fail,invalid JSON,This is a feature request.
+mock (fixed invented responses; NOT model evaluation),structured,T01,The invoice charged me twice for my plan.,billing,billing,True,True,True,pass,,"{""category"":""billing""}"
+mock (fixed invented responses; NOT model evaluation),structured,T02,The dashboard crashes when I export a report.,technical,technical,True,True,True,pass,,"{""category"":""technical""}"
+mock (fixed invented responses; NOT model evaluation),structured,T03,I forgot my password and cannot sign in.,account,account,True,True,True,pass,,"{""category"":""account""}"
+mock (fixed invented responses; NOT model evaluation),structured,T04,Can you tell me where to find the product documentation?,other,other,True,True,True,pass,,"{""category"":""other""}"
+mock (fixed invented responses; NOT model evaluation),structured,T05,Please send a receipt for last month's payment.,billing,billing,True,True,True,pass,,"{""category"":""billing""}"
+mock (fixed invented responses; NOT model evaluation),structured,T06,The upload button shows error 500.,technical,technical,True,True,True,pass,,"{""category"":""technical""}"
+mock (fixed invented responses; NOT model evaluation),structured,T07,I need to change the email address on my profile.,account,account,True,True,True,pass,,"{""category"":""account""}"
+mock (fixed invented responses; NOT model evaluation),structured,T08,Do you have plans to add a dark mode?,other,technical,True,True,False,fail,wrong category,"{""category"":""technical""}"

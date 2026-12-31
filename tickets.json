@@ -1,0 +1,10 @@
+[
+  {"id":"T01","text":"The invoice charged me twice for my plan.","expected":"billing"},
+  {"id":"T02","text":"The dashboard crashes when I export a report.","expected":"technical"},
+  {"id":"T03","text":"I forgot my password and cannot sign in.","expected":"account"},
+  {"id":"T04","text":"Can you tell me where to find the product documentation?","expected":"other"},
+  {"id":"T05","text":"Please send a receipt for last month's payment.","expected":"billing"},
+  {"id":"T06","text":"The upload button shows error 500.","expected":"technical"},
+  {"id":"T07","text":"I need to change the email address on my profile.","expected":"account"},
+  {"id":"T08","text":"Do you have plans to add a dark mode?","expected":"other"}
+]
